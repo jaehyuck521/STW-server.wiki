@@ -2,7 +2,7 @@
 
 Server API is implemented by Flask framework
 
->The server address is http://3.35.47.128
+>The server address is http://3.38.181.62
 
 >The server is deployed by AWS EC2, The database is AWS RDS-MYSQL
 
